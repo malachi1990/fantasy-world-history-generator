@@ -1,0 +1,1 @@
+data class Era(ordinal : Int, type : EraType){}

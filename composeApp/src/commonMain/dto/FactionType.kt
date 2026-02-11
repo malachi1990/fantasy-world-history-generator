@@ -1,0 +1,3 @@
+enum class FactionType {
+    REGIONAL, NATIONAL, RELIGIOUS, WORLD, DEMONIC, PLANAR;
+}
